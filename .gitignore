@@ -1,0 +1,5 @@
+ideas.md
+build/
+.cache/
+compile_commands.json
+.clangd
